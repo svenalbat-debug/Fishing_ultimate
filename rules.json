@@ -1,0 +1,216 @@
+{
+  "format": 1,
+  "updated": "2026-11-28",
+  "states": [
+    {
+      "state": "mv",
+      "source": {
+        "regulation": "Binnenfischereiverordnung M-V (BiFVO M-V) vom 15.08.2005 für Binnengewässer und Küstenfischereiverordnung M-V (KüFVO M-V) vom 28.11.2006 für die Küste",
+        "asOf": "Binnen: BiFVO-Arbeitskopie des LALLF mit Änderung vom 27.01.2011. Küste: KüFVO-Arbeitskopie des LALLF mit der Fünften Änderung vom 11.09.2026, in Kraft seit 29.09.2026. Beides mit der Übersicht des LALLF vom 08.10.2026 abgeglichen, abgerufen am 28.11.2026.",
+        "url": "https://www.lallf.de/fischerei/fischereischutz/mindestmasseschonzeiten/",
+        "i18n": {
+          "en": {
+            "regulation": "Inland Fisheries Ordinance M-V (BiFVO M-V) of 15.08.2005 for inland waters and Coastal Fisheries Ordinance M-V (KüFVO M-V) of 28.11.2006 for the coast",
+            "asOf": "Inland: LALLF working copy of the BiFVO with the amendment of 27.01.2011. Coast: LALLF working copy of the KüFVO with the Fifth Amendment of 11.09.2026, in force since 29.09.2026. Both checked against the LALLF overview of 08.10.2026, retrieved on 28.11.2026."
+          },
+          "da": {
+            "regulation": "Indlandsfiskeriforordningen M-V (BiFVO M-V) af 15.08.2005 for indre vande og Kystfiskeriforordningen M-V (KüFVO M-V) af 28.11.2006 for kysten",
+            "asOf": "Indre vande: LALLF's arbejdskopi af BiFVO med ændring af 27.01.2011. Kyst: LALLF's arbejdskopi af KüFVO med den femte ændring af 11.09.2026, i kraft siden 29.09.2026. Begge sammenholdt med LALLF's oversigt af 08.10.2026, hentet den 28.11.2026."
+          }
+        }
+      },
+      "notes": [
+        "Die Liste enthält die Binnengewässer (BiFVO) und die Küstengewässer der Ostsee mit Bodden und Haffen (KüFVO). Küstenarten stehen mit dem Zusatz Küste oder Ostsee. Die Küstenwerte gelten, soweit EU-Recht nicht Strengeres vorschreibt.",
+        "An der Küste ist die Fischerei mit der Handangel nur für den Eigenbedarf erlaubt (§ 9 Abs. 2 KüFVO).",
+        "Tageslimit an der Küste je Angeltag und Person: 1 Hecht, 3 Zander, 3 Meerforellen und 15 Barsche. Zusätzlich gelten die EU-Tagesfangmengen (§ 9 Abs. 4).",
+        "Geräte an der Küste: höchstens drei Handangeln und eine Köderfischsenke je Person, ständig beaufsichtigt. Je Handangel sind bis zu zwei Köder mit je bis zu drei Haken erlaubt (§ 9 Abs. 3 und 5).",
+        "Boote: In Teilen des Strelasunds, im Rassower Strom und Wieker Bodden und im Greifswalder Bodden bei Neu Reddevitz musst du beim Angeln verankert sein. Driftangeln mit Treibanker ist ausgenommen. Ein Elektro-Bugmotor mit Spot-Lock gilt als Anker, wenn die Positionen aufgezeichnet werden und kontrollierbar sind (§ 9 Abs. 7).",
+        "Schleppangeln: In den Fischereibezirken ist Angeln während der Fortbewegung verboten, gleich ob mit Muskel-, Motor- oder Segelkraft (§ 9 Abs. 8). Vom 15.09. bis 15.03. ist das Angeln während der Fortbewegung mit Motor oder Segel in vier Gebieten verboten: Seegebiet Hiddensee–Rügen innerhalb der Basislinie, Tromper und Prorer Wiek sowie je eine 1 000-m-Zone bei Wustrow–Darß und bei Schleswig-Holstein–Großklützhöved (§ 9 Abs. 9).",
+        "Laichschonbezirke (§ 12): In den ausgewiesenen Gebieten ist jede Fischerei verboten, im Greifswalder Bodden, im Strelasund und zwischen Hiddensee und Rügen vom 01.03. bis 31.05., im Stettiner Haff, im Peenestrom und in der Darßer Boddenkette vom 01.04. bis 31.05. Die Grenzen stehen in Anlage 1 der Verordnung. Fangbereite Geräte dürfen dort in dieser Zeit nicht mitgeführt werden (§ 16 Abs. 3).",
+        "Fischschonbezirke und Flussmündungen (§ 11): In sieben Gebieten ist die Fischerei ganzjährig verboten (Bock, Libben, Peenemündung, Usedomer Kehle, Nordteil Kleiner Jasmunder Bodden, künstliche Riffe Nienhagen und Rosenort). In der Warnowmündung, am Yachthafen Kühlungsborn und in den Mündungsbereichen vieler Zuflüsse ist die Fischerei vom 01.08. bis 28.02. verboten. An einigen Flüssen gelten andere Zeiträume, zum Beispiel bis 30.04. an Recknitz, Saaler Bach, Rosengartener Beek, Barthe, Ziese, Ryck und Brebowbach. In der Warnowmündung ist das Angeln mit der Handangel ausgenommen. Die Grenzen stehen in der Verordnung.",
+        "Ganzjährig geschont an der Küste: Finte, Flussneunauge, Maifisch, Meerneunauge, Stör, Zährte und Ziege. Für Aal und Dorsch gilt 2026 ein EU-Fangverbot für Freizeitangler. Für die Freizeitfischerei im Meer gelten seit 2026 außerdem EU-Pflichten zur Registrierung und zur Meldung bestimmter Fänge. Infos gibt das LALLF.",
+        "Binnengewässer: In Fischwegen und auf 100 m daneben ist der Fischfang verboten (§ 7 BiFVO).",
+        "Binnengewässer: Reißende Fanggeräte sind verboten. Blinkern, Pilken und Spinnen sind erlaubt, solange die Angel nicht reißend eingesetzt wird (§ 9 BiFVO).",
+        "Der Landesanglerverband M-V und andere Bewirtschafter legen für ihre Gewässer oft eigene Maße und Schonzeiten fest. Lies die Gewässerordnung zu deinem Erlaubnisschein."
+      ],
+      "notesI18n": {
+        "en": [
+          "The list covers inland waters (BiFVO) and the Baltic coastal waters including lagoons (Bodden) and haffs (KüFVO). Coastal species are shown with the addition coast or Baltic Sea. The coastal values apply unless EU law is stricter.",
+          "On the coast, rod fishing is allowed for personal use only (section 9, para. 2 KüFVO).",
+          "Daily limit on the coast per angling day and person: 1 pike, 3 zander, 3 sea trout and 15 perch. The EU daily catch limits apply in addition (section 9, para. 4).",
+          "Gear on the coast: at most three rods and one bait-fish lift net per person, under constant supervision. Each rod may have up to two baits with up to three hooks each (section 9, paras. 3 and 5).",
+          "Boats: In parts of the Strelasund, in the Rassower Strom and Wieker Bodden, and in the Greifswalder Bodden near Neu Reddevitz, you must be anchored while fishing. Drift fishing with a drift anchor is exempt. An electric bow-mount motor with spot-lock counts as an anchor if the positions are recorded and can be checked (section 9, para. 7).",
+          "Trolling: In the fishing districts, fishing while moving is prohibited, whether by muscle, motor or sail (section 9, para. 8). From 15.09. to 15.03., fishing while moving under motor or sail is prohibited in four areas: the sea area between Hiddensee and Rügen inside the baseline, Tromper Wiek and Prorer Wiek, and a 1,000 m zone each near Wustrow–Darß and Schleswig-Holstein–Großklützhöved (section 9, para. 9).",
+          "Spawning protection areas (section 12): All fishing is prohibited in the designated areas, in the Greifswalder Bodden, the Strelasund and between Hiddensee and Rügen from 01.03. to 31.05., and in the Stettiner Haff, the Peenestrom and the Darßer Boddenkette from 01.04. to 31.05. The boundaries are set out in Annex 1 of the ordinance. Ready-to-fish gear must not be carried there during this time (section 16, para. 3).",
+          "Fish protection areas and river mouths (section 11): Fishing is prohibited all year in seven areas (Bock, Libben, Peenemündung, Usedomer Kehle, northern part of the Kleiner Jasmunder Bodden, and the artificial reefs Nienhagen and Rosenort). In the Warnow mouth, at the Kühlungsborn marina and in the mouth areas of many tributaries, fishing is prohibited from 01.08. to 28.02. On some rivers other periods apply, for example until 30.04. on the Recknitz, Saaler Bach, Rosengartener Beek, Barthe, Ziese, Ryck and Brebowbach. Fishing with a rod is exempt in the Warnow mouth. The boundaries are set out in the ordinance.",
+          "Protected all year on the coast: twaite shad, river lamprey, allis shad, sea lamprey, sturgeon, vimba bream (Vimba vimba) and ziege (Pelecus cultratus). For 2026, an EU ban on catching eel and cod applies to recreational anglers. Since 2026, EU rules also require registration and reporting of certain catches for recreational sea fishing. The LALLF has details.",
+          "Inland waters: Fishing is prohibited in fish passes and within 100 m next to them (section 7 BiFVO).",
+          "Inland waters: Snagging gear is prohibited. Casting spoons, pilking and spinning are allowed as long as the rod is not used for snagging (section 9 BiFVO).",
+          "The M-V State Anglers’ Association and other managers often set their own sizes and closed seasons for their waters. Read the water rules for your permit."
+        ],
+        "da": [
+          "Listen omfatter indre vande (BiFVO) og Østersøens kystvande med bodden og haffer (KüFVO). Kystarter står med tilføjelsen kyst eller Østersøen. Kystværdierne gælder, medmindre EU-retten er strengere.",
+          "Ved kysten er fiskeri med stang kun tilladt til eget forbrug (§ 9, stk. 2 KüFVO).",
+          "Daglimit ved kysten pr. fiskedag og person: 1 gedde, 3 sandarter, 3 havørreder og 15 aborrer. Derudover gælder EU's daglige fangstmængder (§ 9, stk. 4).",
+          "Redskaber ved kysten: højst tre stænger og et løftenet til agnfisk pr. person, under konstant opsyn. Hver stang må have op til to agn med op til tre kroge hver (§ 9, stk. 3 og 5).",
+          "Både: I dele af Strelasund, i Rassower Strom og Wieker Bodden og i Greifswalder Bodden ved Neu Reddevitz skal du ligge for anker under fiskeriet. Drivfiskeri med drivanker er undtaget. En elektrisk bovmotor med spot-lock gælder som anker, hvis positionerne optages og kan kontrolleres (§ 9, stk. 7).",
+          "Trolling: I fiskeridistrikterne er fiskeri under fremdrift forbudt, uanset om det sker med muskelkraft, motor eller sejl (§ 9, stk. 8). Fra 15.09. til 15.03. er fiskeri under fremdrift med motor eller sejl forbudt i fire områder: havområdet mellem Hiddensee og Rügen inden for basislinjen, Tromper Wiek og Prorer Wiek samt en zone på 1.000 m ved Wustrow–Darß og ved Schleswig-Holstein–Großklützhöved (§ 9, stk. 9).",
+          "Gydefredningsområder (§ 12): I de udpegede områder er alt fiskeri forbudt, i Greifswalder Bodden, Strelasund og mellem Hiddensee og Rügen fra 01.03. til 31.05., i Stettiner Haff, Peenestrom og Darßer Boddenkette fra 01.04. til 31.05. Grænserne fremgår af bilag 1 til forordningen. Fiskeklare redskaber må ikke medbringes dér i denne periode (§ 16, stk. 3).",
+          "Fiskefredningsområder og flodmundinger (§ 11): I syv områder er fiskeri forbudt hele året (Bock, Libben, Peenemündung, Usedomer Kehle, den nordlige del af Kleiner Jasmunder Bodden samt de kunstige rev Nienhagen og Rosenort). I Warnow-mundingen, ved lystbådehavnen i Kühlungsborn og i mundingsområderne ved mange tilløb er fiskeri forbudt fra 01.08. til 28.02. Ved nogle floder gælder andre perioder, for eksempel til 30.04. ved Recknitz, Saaler Bach, Rosengartener Beek, Barthe, Ziese, Ryck og Brebowbach. Fiskeri med stang er undtaget i Warnow-mundingen. Grænserne fremgår af forordningen.",
+          "Fredet hele året ved kysten: finte (Alosa fallax), flodlampret, majfisk (Alosa alosa), havlampret, stør, vimba (Vimba vimba) og ziege (Pelecus cultratus). For 2026 gælder et EU-forbud mod fangst af ål og torsk for lystfiskere. Siden 2026 kræver EU-reglerne desuden registrering og indberetning af visse fangster ved lystfiskeri i havet. LALLF har yderligere oplysninger.",
+          "Indre vande: Fiskeri er forbudt i fiskepassager og inden for 100 m ved siden af dem (§ 7 BiFVO).",
+          "Indre vande: Rykkende fangstredskaber (snagging) er forbudt. Fiskeri med blink, pilkning og spinnefiskeri er tilladt, så længe stangen ikke bruges til at rykke fisk fast (§ 9 BiFVO).",
+          "Mecklenburg-Vorpommerns lystfiskerforbund og andre forvaltere fastsætter ofte egne mål og fredningstider for deres vande. Læs reglerne for vandet i dit fiskekort."
+        ]
+      },
+      "rules": [
+        {
+          "species": "Aal (Küste)",
+          "minSize": 50,
+          "season": "ganzjährig",
+          "note": "Für 2026 gilt nach EU-Recht ein Fangverbot für Freizeitangler in den EU-Meeresgewässern. Das Mindestmaß von 50 cm steht in § 4 KüFVO. Regeln für das nächste Jahr beim LALLF prüfen.",
+          "i18n": {
+            "en": {
+              "note": "For 2026, EU law bans recreational anglers from catching eel in EU marine waters. The minimum size of 50 cm is set in section 4 of the KüFVO. Check the rules for the next year with the LALLF."
+            },
+            "da": {
+              "note": "For 2026 gælder der efter EU-retten et fangstforbud for lystfiskere i EU's havvande. Mindstemålet på 50 cm fremgår af § 4 i KüFVO. Tjek reglerne for næste år hos LALLF."
+            }
+          }
+        },
+        {
+          "species": "Barsch (Küste)",
+          "minSize": 20,
+          "dailyLimit": 15,
+          "season": "keine",
+          "note": "Höchstens 15 Barsche je Angeltag und Person (§ 9 Abs. 4). Das Tageslimit gilt seit dem 29.09.2026.",
+          "i18n": {
+            "en": {
+              "note": "At most 15 perch per angling day and person (section 9, para. 4). The daily limit applies since 29.09.2026."
+            },
+            "da": {
+              "note": "Højst 15 aborrer pr. fiskedag og person (§ 9, stk. 4). Daglimitten gælder siden 29.09.2026."
+            }
+          }
+        },
+        {
+          "species": "Dorsch (Ostsee)",
+          "season": "ganzjährig",
+          "note": "Für 2026 gilt ein EU-weites Fangverbot für Dorsch für Freizeitangler. Für das nächste Jahr legt die EU die Regeln neu fest, bitte beim LALLF prüfen.",
+          "i18n": {
+            "en": {
+              "note": "For 2026, an EU-wide ban on catching cod applies to recreational anglers. The EU sets the rules anew for the next year, please check with the LALLF."
+            },
+            "da": {
+              "note": "For 2026 gælder et EU-dækkende fangstforbud for torsk for lystfiskere. EU fastsætter reglerne på ny for det kommende år, tjek venligst hos LALLF."
+            }
+          }
+        },
+        {
+          "species": "Flunder (Küste)",
+          "minSize": 25,
+          "season": "keine"
+        },
+        {
+          "species": "Glattbutt (Küste)",
+          "minSize": 30,
+          "season": "keine"
+        },
+        {
+          "species": "Hecht (Küste)",
+          "minSize": 60,
+          "maxSize": 90,
+          "dailyLimit": 1,
+          "season": "01.03.–30.04.",
+          "note": "Entnahmefenster 60–90 cm seit dem 29.09.2026: Mit der Handangel gefangene Hechte über 90 cm dürfen nicht behalten werden (§ 4 Abs. 2). Höchstens 1 Hecht je Angeltag und Person (§ 9 Abs. 4).",
+          "i18n": {
+            "en": {
+              "note": "Harvest window 60–90 cm since 29.09.2026: Pike over 90 cm caught by rod must not be kept (section 4, para. 2). At most 1 pike per angling day and person (section 9, para. 4)."
+            },
+            "da": {
+              "note": "Fangstvindue på 60–90 cm siden 29.09.2026: Gedder over 90 cm fanget med stang må ikke beholdes (§ 4, stk. 2). Højst 1 gedde pr. fiskedag og person (§ 9, stk. 4)."
+            }
+          }
+        },
+        {
+          "species": "Kliesche (Küste)",
+          "minSize": 25,
+          "season": "keine"
+        },
+        {
+          "species": "Lachs (Küste)",
+          "minSize": 60,
+          "season": "15.09.–14.12.",
+          "note": "Außerhalb der Zone bis vier Seemeilen vor der Basislinie gilt zusätzlich eine Schonzeit vom 01.06. bis 15.09. (§ 5).",
+          "i18n": {
+            "en": {
+              "note": "Outside the zone up to four nautical miles from the baseline, a closed season from 01.06. to 15.09. also applies (section 5)."
+            },
+            "da": {
+              "note": "Uden for zonen op til fire sømil fra basislinjen gælder desuden en fredningstid fra 01.06. til 15.09. (§ 5)."
+            }
+          }
+        },
+        {
+          "species": "Meerforelle (Küste)",
+          "minSize": 48,
+          "dailyLimit": 3,
+          "season": "15.09.–14.12.",
+          "note": "Mindestmaß 48 cm seit dem 29.09.2026. Höchstens 3 Meerforellen je Angeltag und Person (§ 9 Abs. 4). Außerhalb der Zone bis vier Seemeilen vor der Basislinie gilt zusätzlich eine Schonzeit vom 01.06. bis 15.09. (§ 5).",
+          "i18n": {
+            "en": {
+              "note": "Minimum size 48 cm since 29.09.2026. At most 3 sea trout per angling day and person (section 9, para. 4). Outside the zone up to four nautical miles from the baseline, a closed season from 01.06. to 15.09. also applies (section 5)."
+            },
+            "da": {
+              "note": "Mindstemål 48 cm siden 29.09.2026. Højst 3 havørreder pr. fiskedag og person (§ 9, stk. 4). Uden for zonen op til fire sømil fra basislinjen gælder desuden en fredningstid fra 01.06. til 15.09. (§ 5)."
+            }
+          }
+        },
+        {
+          "species": "Quappe (Küste)",
+          "minSize": 30,
+          "season": "keine"
+        },
+        {
+          "species": "Schnäpel (Küste)",
+          "minSize": 40,
+          "season": "01.11.–30.11."
+        },
+        {
+          "species": "Scholle (Küste)",
+          "minSize": 25,
+          "season": "keine"
+        },
+        {
+          "species": "Steinbutt (Küste)",
+          "minSize": 30,
+          "season": "keine",
+          "note": "Eine Schonzeit gibt es seit der Fünften Änderung der KüFVO (in Kraft seit 29.09.2026) nicht mehr.",
+          "i18n": {
+            "en": {
+              "note": "There has been no closed season since the Fifth Amendment of the KüFVO (in force since 29.09.2026)."
+            },
+            "da": {
+              "note": "Der er ikke længere fredningstid siden den femte ændring af KüFVO (i kraft siden 29.09.2026)."
+            }
+          }
+        },
+        {
+          "species": "Zander (Küste)",
+          "minSize": 45,
+          "dailyLimit": 3,
+          "season": "23.04.–22.05.",
+          "note": "Mindestmaß 40 cm in den Fischereibezirken Darßer Boddenkette, Peenestrom und Stettiner Haff (§ 4). Höchstens 3 Zander je Angeltag und Person (§ 9 Abs. 4).",
+          "i18n": {
+            "en": {
+              "note": "Minimum size 40 cm in the fishing districts Darßer Boddenkette, Peenestrom and Stettiner Haff (Szczecin Lagoon) (section 4). At most 3 zander per angling day and person (section 9, para. 4)."
+            },
+            "da": {
+              "note": "Mindstemål 40 cm i fiskeridistrikterne Darßer Boddenkette, Peenestrom og Stettiner Haff (§ 4). Højst 3 sandarter pr. fiskedag og person (§ 9, stk. 4)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

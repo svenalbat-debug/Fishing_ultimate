@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "items": [
     {
       "id": "event-angelmesse-duisburg-2027",
@@ -243,22 +243,22 @@
       "regions": [
         "mv"
       ],
-      "title": "MV Küste: Neue Fangregeln für Hecht, Barsch und Meerforelle",
-      "text": "In den Küstengewässern Mecklenburg-Vorpommerns gilt eine geänderte Küstenfischereiverordnung. Hecht: Mindestmaß 60 cm, Obergrenze 90 cm in der Handangelfischerei, höchstens 1 Hecht pro Person und Tag. Barsch: höchstens 15 pro Person und Tag. Meerforelle: Mindestmaß 48 cm. Die bisherige Schonzeit für Steinbutt im Landesrecht entfällt. Das gilt für Bodden, Haffe und Ostsee, nicht für Binnengewässer. Prüfe die genaue Fassung beim LALLF.",
+      "title": "MV Küste: Neue Fangregeln für Hecht, Zander, Barsch und Meerforelle",
+      "text": "In den Küstengewässern Mecklenburg-Vorpommerns gilt seit dem 29.09.2026 die geänderte Küstenfischereiverordnung. Hecht: Mindestmaß 60 cm, Hechte über 90 cm dürfen nicht behalten werden. Meerforelle: Mindestmaß 48 cm. Die Schonzeit für Steinbutt entfällt. Pro Angeltag und Person sind höchstens 1 Hecht, 3 Zander, 3 Meerforellen und 15 Barsche erlaubt. Gefischt werden darf nur für den Eigenbedarf. In den Laichschonbezirken ist im Frühjahr jede Fischerei verboten, Zeiten und Gebiete stehen in der Verordnung. Das gilt für Bodden, Haffe und Ostsee, nicht für Binnengewässer. Prüfe die genaue Fassung beim LALLF.",
       "date": "2026-09-29",
-      "sourceName": "Anglerboard, nach Angaben des Umweltministeriums M-V, Stand 29.09.2026",
-      "sourceURL": "https://www.anglerboard.de/threads/neue-fangregeln-in-mv.365944/",
+      "sourceName": "LALLF M-V, Küstenfischereiverordnung (Arbeitskopie mit Änderung vom 11.09.2026)",
+      "sourceURL": "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2006_KueFVO_2026.pdf",
       "validUntil": "2027-06-30",
       "i18n": {
         "en": {
-          "title": "MV coast: new catch rules for pike, perch and sea trout",
-          "text": "A revised coastal fisheries ordinance applies in the coastal waters of Mecklenburg-Western Pomerania. Pike: minimum size 60 cm, upper limit 90 cm for rod fishing, at most 1 pike per person per day. Perch: at most 15 per person per day. Sea trout: minimum size 48 cm. The previous closed season for turbot in state law is dropped. This applies to the lagoons (Bodden), haffs and the Baltic Sea, not to inland waters. Check the exact wording with the LALLF.",
-          "sourceName": "Anglerboard, citing the Ministry of the Environment of M-V, as of 29.09.2026"
+          "title": "MV coast: new catch rules for pike, zander, perch and sea trout",
+          "text": "A revised coastal fisheries ordinance has applied in the coastal waters of Mecklenburg-Western Pomerania since 29.09.2026. Pike: minimum size 60 cm, pike over 90 cm must not be kept. Sea trout: minimum size 48 cm. The closed season for turbot is dropped. Per angling day and person, at most 1 pike, 3 zander, 3 sea trout and 15 perch are allowed. Fishing is allowed for personal use only. In the spawning protection areas all fishing is prohibited in spring; times and areas are set out in the ordinance. This applies to the lagoons (Bodden), haffs and the Baltic Sea, not to inland waters. Check the exact wording with the LALLF.",
+          "sourceName": "LALLF M-V, Coastal Fisheries Ordinance (working copy with the amendment of 11.09.2026)"
         },
         "da": {
-          "title": "MV-kysten: Nye fangstregler for gedde, aborre og havørred",
-          "text": "I Mecklenburg-Vorpommerns kystfarvande gælder en ændret kystfiskeriforordning. Gedde: mindstemål 60 cm, øvre grænse 90 cm ved stangfiskeri, højst 1 gedde pr. person pr. dag. Aborre: højst 15 pr. person pr. dag. Havørred: mindstemål 48 cm. Den hidtidige fredningstid for pighvar i landsretten bortfalder. Det gælder boddene, haffene og Østersøen, ikke indre vande. Tjek den nøjagtige ordlyd hos LALLF.",
-          "sourceName": "Anglerboard, med henvisning til miljøministeriet i M-V, pr. 29.09.2026"
+          "title": "MV-kysten: Nye fangstregler for gedde, sandart, aborre og havørred",
+          "text": "I Mecklenburg-Vorpommerns kystfarvande gælder siden 29.09.2026 en ændret kystfiskeriforordning. Gedde: mindstemål 60 cm, gedder over 90 cm må ikke beholdes. Havørred: mindstemål 48 cm. Fredningstiden for pighvar bortfalder. Pr. fiskedag og person er højst 1 gedde, 3 sandarter, 3 havørreder og 15 aborrer tilladt. Der må kun fiskes til eget forbrug. I gydefredningsområderne er alt fiskeri forbudt om foråret; tidspunkter og områder fremgår af forordningen. Det gælder boddene, haffene og Østersøen, ikke indre vande. Tjek den nøjagtige ordlyd hos LALLF.",
+          "sourceName": "LALLF M-V, Kystfiskeriforordningen (arbejdskopi med ændring af 11.09.2026)"
         }
       }
     },
