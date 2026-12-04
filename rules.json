@@ -16,6 +16,10 @@
           "da": {
             "regulation": "Indlandsfiskeriforordningen M-V (BiFVO M-V) af 15.08.2005 for indre vande og Kystfiskeriforordningen M-V (KüFVO M-V) af 28.11.2006 for kysten",
             "asOf": "Indre vande: LALLF's arbejdskopi af BiFVO med ændring af 27.01.2011. Kyst: LALLF's arbejdskopi af KüFVO med den femte ændring af 11.09.2026, i kraft siden 29.09.2026. Begge sammenholdt med LALLF's oversigt af 08.10.2026, hentet den 28.11.2026."
+          },
+          "nl": {
+            "regulation": "Binnenvisserijverordening M-V (BiFVO M-V) van 15.08.2005 voor binnenwateren en kustvisserijverordening M-V (KüFVO M-V) van 28.11.2006 voor de kust",
+            "asOf": "Binnen: werkkopie van het LALLF van de BiFVO met de wijziging van 27.01.2011. Kust: werkkopie van het LALLF van de KüFVO met de vijfde wijziging van 11.09.2026, van kracht sinds 29.09.2026. Beide vergeleken met het overzicht van het LALLF van 08.10.2026, geraadpleegd op 28.11.2026."
           }
         }
       },
@@ -61,6 +65,20 @@
           "Indre vande: Fiskeri er forbudt i fiskepassager og inden for 100 m ved siden af dem (§ 7 BiFVO).",
           "Indre vande: Rykkende fangstredskaber (snagging) er forbudt. Fiskeri med blink, pilkning og spinnefiskeri er tilladt, så længe stangen ikke bruges til at rykke fisk fast (§ 9 BiFVO).",
           "Mecklenburg-Vorpommerns lystfiskerforbund og andre forvaltere fastsætter ofte egne mål og fredningstider for deres vande. Læs reglerne for vandet i dit fiskekort."
+        ],
+        "nl": [
+          "De lijst omvat de binnenwateren (BiFVO) en de kustwateren van de Oostzee inclusief lagunes (Bodden) en haffen (KüFVO). Kustsoorten staan met de toevoeging Kust of Oostzee. De kustwaarden gelden voor zover EU-recht niet strenger is.",
+          "Aan de kust is vissen met de handhengel alleen toegestaan voor eigen gebruik (§ 9 lid 2 KüFVO).",
+          "Daglimiet aan de kust per visdag en persoon: 1 snoek, 3 snoekbaarzen, 3 zeeforellen en 15 baarzen. Daarnaast gelden de EU-daglimieten (§ 9 lid 4).",
+          "Materiaal aan de kust: maximaal drie handhengels en één aasvisfuik per persoon, voortdurend onder toezicht. Per handhengel zijn tot twee aassoorten met elk maximaal drie haken toegestaan (§ 9 lid 3 en 5).",
+          "Boten: in delen van de Strelasund, in de Rassower Strom en het Wieker Bodden en in het Greifswalder Bodden bij Neu Reddevitz moet je tijdens het vissen voor anker liggen. Driftvissen met drijfanker is uitgezonderd. Een elektrische boegmotor met spot-lock geldt als anker als de posities worden geregistreerd en gecontroleerd kunnen worden (§ 9 lid 7).",
+          "Slepen: in de visserijdistricten is vissen tijdens het varen verboden, of het nu met spierkracht, motor of zeil is (§ 9 lid 8). Van 15.09. tot 15.03. is vissen tijdens het varen met motor of zeil verboden in vier gebieden: het zeegebied tussen Hiddensee en Rügen binnen de basislijn, Tromper Wiek en Prorer Wiek, en een zone van 1.000 m bij Wustrow–Darß en bij Sleeswijk-Holstein–Großklützhöved (§ 9 lid 9).",
+          "Paaibeschermingsgebieden (§ 12): in de aangewezen gebieden is alle visserij verboden, in het Greifswalder Bodden, de Strelasund en tussen Hiddensee en Rügen van 01.03. tot 31.05., en in het Stettiner Haff, de Peenestrom en de Darßer Boddenkette van 01.04. tot 31.05. De grenzen staan in bijlage 1 van de verordening. Visklaar materiaal mag in deze periode daar niet worden meegevoerd (§ 16 lid 3).",
+          "Visbeschermingsgebieden en riviermondingen (§ 11): in zeven gebieden is vissen het hele jaar verboden (Bock, Libben, Peenemündung, Usedomer Kehle, noordelijk deel van het Kleiner Jasmunder Bodden en de kunstmatige riffen Nienhagen en Rosenort). In de monding van de Warnow, bij de jachthaven van Kühlungsborn en in de monden van veel zijrivieren is vissen verboden van 01.08. tot 28.02. Bij sommige rivieren gelden andere periodes, bijvoorbeeld tot 30.04. bij de Recknitz, Saaler Bach, Rosengartener Beek, Barthe, Ziese, Ryck en Brebowbach. Vissen met de hengel is in de Warnowmonding uitgezonderd. De grenzen staan in de verordening.",
+          "Het hele jaar beschermd aan de kust: fint, rivierprik, elft, zeeprik, steur, vimba (Vimba vimba) en zeekarper (Pelecus cultratus). Voor 2026 geldt een EU-verbod voor recreatieve hengelaars om paling en kabeljauw te vangen. Sinds 2026 vereisen EU-regels ook registratie en melding van bepaalde vangsten bij recreatieve zeevisserij. Het LALLF heeft details.",
+          "Binnenwateren: in vistrappen en binnen 100 m ernaast is vissen verboden (§ 7 BiFVO).",
+          "Binnenwateren: scheurende vangmiddelen zijn verboden. Werpen met lepels, pilken en spinvissen is toegestaan zolang de hengel niet scheurend wordt gebruikt (§ 9 BiFVO).",
+          "De Landesanglerverband M-V en andere beheerders leggen voor hun wateren vaak eigen maten en gesloten tijden vast. Lees de waterregels bij je vergunning."
         ]
       },
       "rules": [
@@ -75,6 +93,9 @@
             },
             "da": {
               "note": "For 2026 gælder der efter EU-retten et fangstforbud for lystfiskere i EU's havvande. Mindstemålet på 50 cm fremgår af § 4 i KüFVO. Tjek reglerne for næste år hos LALLF."
+            },
+            "nl": {
+              "note": "Voor 2026 verbiedt EU-recht recreatieve hengelaars paling te vangen in EU-zeewateren. De minimummaat van 50 cm staat in § 4 van de KüFVO. Controleer de regels voor het volgende jaar bij het LALLF."
             }
           }
         },
@@ -90,6 +111,9 @@
             },
             "da": {
               "note": "Højst 15 aborrer pr. fiskedag og person (§ 9, stk. 4). Daglimitten gælder siden 29.09.2026."
+            },
+            "nl": {
+              "note": "Maximaal 15 baarzen per visdag en persoon (§ 9 lid 4). De daglimiet geldt sinds 29.09.2026."
             }
           }
         },
@@ -103,6 +127,9 @@
             },
             "da": {
               "note": "For 2026 gælder et EU-dækkende fangstforbud for torsk for lystfiskere. EU fastsætter reglerne på ny for det kommende år, tjek venligst hos LALLF."
+            },
+            "nl": {
+              "note": "Voor 2026 geldt een EU-breed verbod voor recreatieve hengelaars om kabeljauw te vangen. De EU stelt de regels voor het volgende jaar opnieuw vast, controleer bij het LALLF."
             }
           }
         },
@@ -129,6 +156,9 @@
             },
             "da": {
               "note": "Fangstvindue på 60–90 cm siden 29.09.2026: Gedder over 90 cm fanget med stang må ikke beholdes (§ 4, stk. 2). Højst 1 gedde pr. fiskedag og person (§ 9, stk. 4)."
+            },
+            "nl": {
+              "note": "Maatvenster 60–90 cm sinds 29.09.2026: snoek boven 90 cm die met de hengel is gevangen, mag niet worden meegenomen (§ 4 lid 2). Maximaal 1 snoek per visdag en persoon (§ 9 lid 4)."
             }
           }
         },
@@ -148,6 +178,9 @@
             },
             "da": {
               "note": "Uden for zonen op til fire sømil fra basislinjen gælder desuden en fredningstid fra 01.06. til 15.09. (§ 5)."
+            },
+            "nl": {
+              "note": "Buiten de zone tot vier zeemijl vanaf de basislijn geldt bovendien een gesloten tijd van 01.06. tot 15.09. (§ 5)."
             }
           }
         },
@@ -163,6 +196,9 @@
             },
             "da": {
               "note": "Mindstemål 48 cm siden 29.09.2026. Højst 3 havørreder pr. fiskedag og person (§ 9, stk. 4). Uden for zonen op til fire sømil fra basislinjen gælder desuden en fredningstid fra 01.06. til 15.09. (§ 5)."
+            },
+            "nl": {
+              "note": "Minimummaat 48 cm sinds 29.09.2026. Maximaal 3 zeeforellen per visdag en persoon (§ 9 lid 4). Buiten de zone tot vier zeemijl vanaf de basislijn geldt bovendien een gesloten tijd van 01.06. tot 15.09. (§ 5)."
             }
           }
         },
@@ -192,6 +228,9 @@
             },
             "da": {
               "note": "Der er ikke længere fredningstid siden den femte ændring af KüFVO (i kraft siden 29.09.2026)."
+            },
+            "nl": {
+              "note": "Sinds de vijfde wijziging van de KüFVO (van kracht sinds 29.09.2026) is er geen gesloten tijd meer."
             }
           }
         },
@@ -207,6 +246,9 @@
             },
             "da": {
               "note": "Mindstemål 40 cm i fiskeridistrikterne Darßer Boddenkette, Peenestrom og Stettiner Haff (§ 4). Højst 3 sandarter pr. fiskedag og person (§ 9, stk. 4)."
+            },
+            "nl": {
+              "note": "Minimummaat 40 cm in de visserijdistricten Darßer Boddenkette, Peenestrom en Stettiner Haff (Szczecin-haf) (§ 4). Maximaal 3 snoekbaarzen per visdag en persoon (§ 9 lid 4)."
             }
           }
         }

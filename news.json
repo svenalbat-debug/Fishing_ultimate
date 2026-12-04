@@ -20,6 +20,10 @@
         "da": {
           "text": "Messen for lystfiskere i Landschaftspark Duisburg-Nord. Ifølge messekalenderen er datoen endnu kun et estimat.",
           "dateText": "forventet januar 2027"
+        },
+        "nl": {
+          "text": "De beurs voor hengelaars in het Landschaftspark Duisburg-Nord. De datum is volgens de beurskalender nog een schatting.",
+          "dateText": "verwacht januari 2027"
         }
       }
     },
@@ -42,6 +46,10 @@
         "da": {
           "text": "Fiskemessen i Brandenburg med stænger, lokkefoder, kunstagn, både, fiskerejser og fagblade.",
           "location": "Frankfurt (Oder), messeområdet"
+        },
+        "nl": {
+          "text": "De hengelbeurs in Brandenburg met hengels, voer, kunstaas, boten, visreizen en vakbladen.",
+          "location": "Frankfurt (Oder), beursterrein"
         }
       }
     },
@@ -62,6 +70,9 @@
         },
         "da": {
           "text": "Messe for lystfiskeri med fiskeudstyr, tilbehør, beklædning og fiskerejser."
+        },
+        "nl": {
+          "text": "Beurs voor de hengelsport met hengelmateriaal, accessoires, kleding en visreizen."
         }
       }
     },
@@ -82,6 +93,9 @@
         },
         "da": {
           "text": "Fiskemesse med foredrag af kendte fiskespecialister og workshops om lystfiskeri."
+        },
+        "nl": {
+          "text": "Hengelbeurs met lezingen van bekende hengelspecialisten en workshops over alles rondom het vissen."
         }
       }
     },
@@ -104,6 +118,11 @@
           "title": "Torsk: Lystfiskeri i den vestlige Østersø forbudt i 2026",
           "text": "Delstaten Slesvig-Holsten gør opmærksom på, at lystfiskeri efter torsk i Østersøen også i 2026 er forbudt hele året. Det gælder også i fjordene (Kieler Förde, Eckernförder Bucht, Flensburger Förde). Der er undtagelser, for eksempel for Slien på den indre side af forbindelseslinjen mellem molehovederne ved Schleimünde. EU's fiskeriråd drøfter reglerne for 2027 i slutningen af 2026.",
           "sourceName": "Delstaten Slesvig-Holsten"
+        },
+        "nl": {
+          "title": "Kabeljauw: recreatief vissen in de westelijke Oostzee in 2026 verboden",
+          "text": "De deelstaat Sleeswijk-Holstein wijst erop dat recreatief vissen op kabeljauw in de Oostzee in 2026 het hele jaar verboden blijft. Dit geldt ook in de fjorden (Kieler Förde, Eckernförder Bucht, Flensburger Förde). Er zijn uitzonderingen, bijvoorbeeld voor de Schlei aan de binnenzijde van de lijn die de pierkoppen bij Schleimünde verbindt. De EU-visserijraad bespreekt de regels voor 2027 eind 2026.",
+          "sourceName": "Deelstaat Sleeswijk-Holstein"
         }
       }
     },
@@ -126,6 +145,11 @@
           "title": "Vestlige Østersø: Sildebestanden fortsat kritisk",
           "text": "Ifølge Det Internationale Havundersøgelsesråd (ICES) er sildebestanden i den vestlige Østersø fortsat i en kritisk tilstand. Det tyske forbundskontor for landbrug og fødevarer (BLE) har for 2026 bekendtgjort hasteforanstaltninger, herunder lukkeperioder for erhvervsfiskeriet fra den 16. august til den 31. oktober 2026. Tjek de gældende regler for lystfiskere hos den ansvarlige myndighed, før du fisker efter sild.",
           "sourceName": "BLE, bekendtgørelse af 15. juni 2026"
+        },
+        "nl": {
+          "title": "Westelijke Oostzee: haringbestand nog steeds kritiek",
+          "text": "Volgens de Internationale Raad voor Onderzoek van de Zee (ICES) verkeert het haringbestand in de westelijke Oostzee nog steeds in een kritieke toestand. Voor 2026 heeft het Duitse federale bureau voor landbouw en voeding noodmaatregelen aangekondigd, waaronder gesloten tijden voor de beroepsvisserij van 16 augustus tot 31 oktober 2026. Controleer vóór het vissen op haring de actuele regels voor hengelaars bij de bevoegde instantie.",
+          "sourceName": "BLE, bekendmaking van 15 juni 2026"
         }
       }
     },
@@ -146,6 +170,9 @@
         },
         "da": {
           "text": "International messe for lystfiskeri, fluefiskeri og akvaristik i Friedrichshafen ved Bodensøen."
+        },
+        "nl": {
+          "text": "Internationale vakbeurs voor hengelsport, vliegvissen en aquaristiek in Friedrichshafen aan de Bodensee."
         }
       }
     },
@@ -165,6 +192,9 @@
         },
         "da": {
           "text": "Messe for karpefiskere og alle, der holder af at fiske. Udstillere viser tøj, stænger, hjul, liner, madding og tilbehør."
+        },
+        "nl": {
+          "text": "Beurs voor karpervissers en iedereen die graag vist. Exposanten tonen kleding, hengels, molens, lijnen, kunstaas en accessoires."
         }
       }
     },
@@ -187,6 +217,10 @@
         "da": {
           "text": "Messen for lystfiskere i Nordøst-regionen med fokus på karpe- og mallefiskeri. Ifølge messekalenderen er datoen endnu kun et estimat.",
           "dateText": "forventet februar 2027"
+        },
+        "nl": {
+          "text": "De hengelbeurs voor de regio noordoost, gericht op karper- en meervalvissen. De datum is volgens de beurskalender nog een schatting.",
+          "dateText": "verwacht februari 2027"
         }
       }
     },
@@ -209,6 +243,11 @@
           "title": "Karuds er Årets fisk 2027",
           "text": "Den tyske lystfiskerforening (DAFV) har valgt karudsen til Årets fisk 2027 med 59 procent af stemmerne. Den anses for at være stærkt truet på landsplan og står for små, planterige stillevande. De øvrige kandidater var nordsøsnæbel og flodlampret.",
           "sourceName": "DAFV, pressemeddelelse af 02.11.2026"
+        },
+        "nl": {
+          "title": "De kroeskarper is Vis van het Jaar 2027",
+          "text": "De Duitse hengelbond (DAFV) heeft de kroeskarper met 59 procent van de stemmen gekozen tot Vis van het Jaar 2027. Hij geldt landelijk als kritiek bedreigd en staat voor kleine, plantenrijke stilstaande wateren. De andere kandidaten waren de Noordzeehouting en de rivierprik.",
+          "sourceName": "DAFV, persbericht van 02.11.2026"
         }
       }
     },
@@ -234,6 +273,11 @@
           "title": "NRW: Nyt digitalt fiskekort",
           "text": "Siden 1. juli 2026 gælder den ændrede fiskerilov i Nordrhein-Westfalen. Fiskekort findes i det nye format som et forfalskningssikkert kort med NFC-chip og som elektronisk certifikat på smartphonen. Har du bestået fiskeriprøven eller fået dit kort før 3. juli 2026, skal du ansøge om det nye kort én gang hos din kommune.",
           "sourceName": "Delstaten NRW, pressemeddelelse af 29.06.2026"
+        },
+        "nl": {
+          "title": "NRW: nieuwe digitale visakte",
+          "text": "Sinds 1 juli 2026 geldt in Noordrijn-Westfalen de gewijzigde deelstaatvisserijwet. Visakten zijn beschikbaar in het nieuwe formaat als vervalsingsbestendige kaart met NFC-chip en als elektronisch bewijs op je smartphone. Heb je je visexamen vóór 3 juli 2026 behaald of je akte ontvangen, dan moet je eenmalig bij je gemeente de nieuwe akte aanvragen.",
+          "sourceName": "Deelstaat NRW, persbericht van 29.06.2026"
         }
       }
     },
@@ -259,6 +303,11 @@
           "title": "MV-kysten: Nye fangstregler for gedde, sandart, aborre og havørred",
           "text": "I Mecklenburg-Vorpommerns kystfarvande gælder siden 29.09.2026 en ændret kystfiskeriforordning. Gedde: mindstemål 60 cm, gedder over 90 cm må ikke beholdes. Havørred: mindstemål 48 cm. Fredningstiden for pighvar bortfalder. Pr. fiskedag og person er højst 1 gedde, 3 sandarter, 3 havørreder og 15 aborrer tilladt. Der må kun fiskes til eget forbrug. I gydefredningsområderne er alt fiskeri forbudt om foråret; tidspunkter og områder fremgår af forordningen. Det gælder boddene, haffene og Østersøen, ikke indre vande. Tjek den nøjagtige ordlyd hos LALLF.",
           "sourceName": "LALLF M-V, Kystfiskeriforordningen (arbejdskopi med ændring af 11.09.2026)"
+        },
+        "nl": {
+          "title": "Kust M-V: nieuwe vangstregels voor snoek, snoekbaars, baars en zeeforel",
+          "text": "Sinds 29.09.2026 geldt in de kustwateren van Mecklenburg-Voor-Pommeren een herziene kustvisserijverordening. Snoek: minimummaat 60 cm, snoek boven 90 cm mag niet worden meegenomen. Zeeforel: minimummaat 48 cm. De gesloten tijd voor tarbot vervalt. Per visdag en persoon zijn maximaal 1 snoek, 3 snoekbaarzen, 3 zeeforellen en 15 baarzen toegestaan. Vissen is alleen toegestaan voor eigen gebruik. In de paaibeschermingsgebieden is in het voorjaar alle visserij verboden; tijden en gebieden staan in de verordening. Dit geldt voor de lagunes (Bodden), de haffen en de Oostzee, niet voor binnenwateren. Controleer de exacte tekst bij het LALLF.",
+          "sourceName": "LALLF M-V, kustvisserijverordening (werkkopie met de wijziging van 11.09.2026)"
         }
       }
     },
@@ -283,6 +332,11 @@
           "title": "Ål: Intet målrettet fiskeri i Nord- og Østersøen indtil marts 2027",
           "text": "Delstaten Slesvig-Holsten gør opmærksom på, at målrettet lystfiskeri efter ål ikke er tilladt i Nordsøen og Østersøen. Ål, der fanges ved et tilfælde, skal straks genudsættes skånsomt. Fredningstiden for erhvervsfiskeriet løber i Østersøen fra 15.09.2026 til 15.03.2027 og i Nordsøen fra 01.09.2026 til 28.02.2027. Reglen gælder for 2026 og indtil udløbet af denne fredningstid i 2027.",
           "sourceName": "Delstaten Slesvig-Holsten"
+        },
+        "nl": {
+          "title": "Paling: tot maart 2027 geen gericht vissen in Noordzee en Oostzee",
+          "text": "De deelstaat Sleeswijk-Holstein wijst erop dat gericht hengelen op paling in de Noordzee en de Oostzee niet is toegestaan. Per ongeluk gevangen palingen moeten onmiddellijk en voorzichtig worden teruggezet. De gesloten tijd voor de beroepsvisserij loopt van 15.09.2026 tot 15.03.2027 in de Oostzee en van 01.09.2026 tot 28.02.2027 in de Noordzee. De regel geldt voor 2026 en tot het einde van deze gesloten tijd in 2027.",
+          "sourceName": "Deelstaat Sleeswijk-Holstein"
         }
       }
     }
